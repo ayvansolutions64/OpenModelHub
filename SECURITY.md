@@ -2,12 +2,11 @@
 
 ## Reporting a Vulnerability
 
-**Status: Pending public repository setup (not yet enabled on an unpublished local workspace).**
+**Status: Public repository; GitHub Private Vulnerability Reporting enabled.**
 
-OpenModelHub intends to use **GitHub Private Vulnerability Reporting** as its primary private security disclosure channel once the public GitHub repository is published.
+OpenModelHub uses **GitHub Private Vulnerability Reporting** as its primary private security disclosure channel.
 
-* **For the repository owner (required post-creation / pre-announcement)**: After creating the GitHub repository, activate **`Settings -> Security -> Code security -> Private vulnerability reporting -> Enable`** (or, if preferred, add an approved security contact channel here before removing this notice).
-* **For security researchers (once published and enabled)**: Please **do not open public GitHub issues** for suspected security vulnerabilities. Instead, submit reports privately via GitHub's **Security -> Advisories -> Report a vulnerability** workflow on the repository.
+* **For security researchers**: Please **do not open public GitHub issues** for suspected security vulnerabilities. Instead, submit reports privately via GitHub's **Security -> Advisories -> Report a vulnerability** workflow on the repository.
 
 When submitting a report, please include:
 

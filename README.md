@@ -2,7 +2,7 @@
 
 OpenModelHub is a **local-first AI workspace web application** built with a Python **FastAPI** backend, local **SQLite** persistence, and a **React + TypeScript + Vite** frontend. It provides owner-authenticated access to local and network inference runtimes (starting with Ollama and OpenAI-compatible servers), model inventory synchronization, streaming chat, conversation history, and fail-closed SQLite data safety controls.
 
-> **Pre-Publication Status:** OpenModelHub has not yet been publicly published on GitHub. Copyright and Apache-2.0 attribution are finalized in [LICENSE](LICENSE) and [NOTICE](NOTICE); GitHub Private Vulnerability Reporting ([SECURITY.md](SECURITY.md)) awaits activation once the public repository is created.
+> **Public Release:** OpenModelHub is publicly available on GitHub under the AYVAN SOLUTIONS brand. Copyright and Apache-2.0 attribution are described in [LICENSE](LICENSE) and [NOTICE](NOTICE). Security vulnerabilities can be reported privately through the process described in [SECURITY.md](SECURITY.md).
 
 ---
 
