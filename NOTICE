@@ -1,0 +1,32 @@
+OpenModelHub
+Copyright 2026 — Individual author publishing under the AYVAN SOLUTIONS brand.
+
+This software is distributed under the Apache License, Version 2.0
+(see LICENSE).
+
+Third-Party Dependencies Summary (External Packages vs. Source Repository)
+------------------------------------------------------------------------------
+No third-party libraries, compiled packages, or external font assets are
+vendored or redistributed inside this source repository. The following external
+packages are fetched separately from public registries when users or builders
+run installation (`pip install` or `npm ci`) and remain governed by their
+respective upstream licenses:
+
+- Backend (`backend/requirements.txt`):
+  MIT, BSD-3-Clause, Apache-2.0 (`opentelemetry-api`), PSF-2.0
+  (`typing_extensions`), and MPL-2.0 (`certifi`).
+
+- Frontend (`frontend/package.json` and `frontend/package-lock.json`):
+  Runtime dependencies (`react`, `react-dom`) are MIT-licensed. Development,
+  linting, and build tooling use MIT, Apache-2.0, ISC, BSD-2-Clause,
+  BSD-3-Clause, BlueOak-1.0.0, MIT-0, MPL-2.0 (`lightningcss` and platform
+  binaries), CC0-1.0 (`mdn-data`), and CC-BY-4.0 (`caniuse-lite`).
+
+If you distribute binary packages, container images, or pre-built bundles that
+redistribute installed runtime dependencies, retain applicable upstream
+copyright notices and comply with any file-level notice requirements (such as
+MPL-2.0). No external font CDNs are used or redistributed.
+
+Disclaimer: This summary reflects package metadata observed at release
+preparation time and does not constitute legal advice or guarantee legal
+compliance for any downstream distribution format.

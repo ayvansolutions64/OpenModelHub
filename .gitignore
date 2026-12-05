@@ -1,0 +1,89 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+backend/.venv/
+.venv/
+env/
+venv/
+ENV/
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Database & Local Runtime Data
+*.db
+*.db-wal
+*.db-shm
+*.db-journal
+*.sqlite
+*.sqlite3
+backend/data/*.db
+backend/data/*.db-wal
+backend/data/*.db-shm
+backend/data/*.db-journal
+backend/data/config.json
+backend/data/config.json.tmp.*
+backend/data/auth.json
+backend/data/.auth.json.tmp.*
+backend/data/.owner_token
+backend/data/..owner_token.tmp.*
+backend/data/.openmodelhub.lock
+backend/data/.maintenance_rollback.json
+backend/data/..maintenance_rollback.json.tmp.*
+backend/data/.*.restore_tmp.*
+backend/data/.*.stage_tmp.*
+backend/data/.rollback_stage.*/
+backend/data/.rollback_quarantine.*/
+backend/data/.option_b_stage.*/
+backend/data/.option_b_quarantine.*/
+
+# Node / Frontend
+node_modules/
+frontend/node_modules/
+frontend/dist/
+frontend/.tmp/
+.eslintcache
+
+# Environment files
+.env
+.env.*
+!.env.example
+
+# Logs & temp
+*.log
+*.backup
+*.before-*.backup
+test_registry_sync_errors.txt
+
+# Test & coverage caches
+.pytest_cache/
+.coverage
+coverage/
+
+# OS metadata
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+.DS_Store
+
+# Editor
+.vscode/
+.idea/
+*.swp
+*.swo

@@ -1,0 +1,7 @@
+{
+  "schema_version": 1,
+  "runtime_type": "ollama",
+  "base_url": "http://127.0.0.1:11434",
+  "connect_timeout_seconds": 5.0,
+  "request_timeout_seconds": 180.0
+}
